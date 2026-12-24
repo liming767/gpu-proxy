@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: gpu-proxy
+    runtime: node
+    plan: free
+    buildCommand: "echo no-build"
+    startCommand: "node index.js"
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
